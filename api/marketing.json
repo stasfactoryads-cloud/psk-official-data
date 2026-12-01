@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:26:56+00:00",
+  "generated_at": "2026-12-01T23:22:13+00:00",
   "source": "https://psk-info.ru/api/projects/<slug>/",
   "count": 12,
   "projects": {
@@ -346,7 +346,7 @@
         "is_coming": false,
         "completion_percent": 48
       },
-      "min_price": "12578021.04",
+      "min_price": "13364147.36",
       "landing_url": "https://assambleya.psk-info.ru/",
       "virtual_tour_url": "https://assambleya.psk-info.ru/tour?hideHeader&pano=L",
       "genplan_url": null,
@@ -644,7 +644,7 @@
         "is_coming": false,
         "completion_percent": 50
       },
-      "min_price": "13595592.50",
+      "min_price": "14445317.03",
       "landing_url": "https://gavan.psk-info.ru/",
       "virtual_tour_url": "https://gavan.psk-info.ru/vtour",
       "genplan_url": null,
@@ -1234,7 +1234,7 @@
         "is_coming": false,
         "completion_percent": 30
       },
-      "min_price": "6833541.91",
+      "min_price": "6938883.00",
       "landing_url": "https://sezony.psk-info.ru/",
       "virtual_tour_url": null,
       "genplan_url": null,
@@ -1498,7 +1498,7 @@
         "is_coming": false,
         "completion_percent": 70
       },
-      "min_price": "5613650.00",
+      "min_price": "5641600.00",
       "landing_url": null,
       "virtual_tour_url": "https://file.motionpix.ru/3dd/",
       "genplan_url": null,
