@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T04:30:34+00:00",
+  "generated_at": "2026-12-04T05:40:21+00:00",
   "source": "https://psk-info.ru/api/flats/",
-  "count": 2388,
+  "count": 2389,
   "flats": [
     {
       "id": 100654,
@@ -20,7 +20,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 5,
+      "booking_days": 4,
       "finishing": "С отделкой",
       "assignment": true,
       "leasing": false,
@@ -53,7 +53,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 6,
+      "booking_days": 5,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -812,7 +812,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -1406,7 +1406,7 @@
       "tags": [
         "Рассрочка"
       ],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -3023,7 +3023,7 @@
       "tags": [
         "Рассрочка"
       ],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -3155,7 +3155,7 @@
       "tags": [
         "Рассрочка"
       ],
-      "booking_days": 4,
+      "booking_days": 6,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -3452,7 +3452,7 @@
       "tags": [
         "Рассрочка"
       ],
-      "booking_days": 7,
+      "booking_days": 6,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -3551,7 +3551,7 @@
       "tags": [
         "Рассрочка"
       ],
-      "booking_days": 16,
+      "booking_days": 15,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -3571,7 +3571,7 @@
       "id": 336229,
       "number": "324",
       "type": "apartments",
-      "status": "Свободно",
+      "status": "Бронь",
       "rooms": 0,
       "area": 24.4,
       "floor": 3,
@@ -3584,7 +3584,7 @@
       "tags": [
         "Рассрочка"
       ],
-      "booking_days": null,
+      "booking_days": 1,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -3914,7 +3914,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "С отделкой",
       "assignment": true,
       "leasing": false,
@@ -4396,7 +4396,7 @@
       "id": 487704,
       "number": "20",
       "type": "flat",
-      "status": "Свободно",
+      "status": "Бронь",
       "rooms": 0,
       "area": 25.68,
       "floor": 3,
@@ -4409,7 +4409,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": null,
+      "booking_days": 1,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -4706,7 +4706,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 9,
+      "booking_days": 8,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -6059,7 +6059,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 11,
+      "booking_days": 10,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -6607,7 +6607,7 @@
       "id": 395344,
       "number": "84",
       "type": "flat",
-      "status": "Свободно",
+      "status": "Бронь",
       "rooms": 0,
       "area": 26.69,
       "floor": 5,
@@ -6620,7 +6620,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": null,
+      "booking_days": 1,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -6845,7 +6845,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": null,
+      "booking_days": 27,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -7481,7 +7481,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -7543,7 +7543,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 8,
+      "booking_days": 7,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -7574,7 +7574,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 8,
+      "booking_days": 7,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -7605,7 +7605,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 8,
+      "booking_days": 7,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -7762,7 +7762,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -8519,7 +8519,7 @@
       "id": 487542,
       "number": "29",
       "type": "flat",
-      "status": "Свободно",
+      "status": "Бронь",
       "rooms": 1,
       "area": 29.25,
       "floor": 3,
@@ -8532,7 +8532,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": null,
+      "booking_days": 6,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -8715,7 +8715,7 @@
       "id": 487533,
       "number": "20",
       "type": "flat",
-      "status": "Бронь",
+      "status": "Свободно",
       "rooms": 1,
       "area": 30.16,
       "floor": 3,
@@ -8891,7 +8891,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -9539,7 +9539,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -10185,7 +10185,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 13,
+      "booking_days": 12,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -10885,39 +10885,6 @@
       "project_class": "Комфорт",
       "plan": "https://storage.yandexcloud.net/psk-media/media/p/p/dbaa845f7c9d8f2f32d924dd39ee363d05181fbd.svg",
       "floor_plan": "https://storage.yandexcloud.net/psk-media/media/b/f/p/b2a11cb18e098aff9a75b53d4124606ff965c8e9.svg"
-    },
-    {
-      "id": 395178,
-      "number": "108",
-      "type": "flat",
-      "status": "Бронь",
-      "rooms": 1,
-      "area": 33.4,
-      "floor": 2,
-      "max_floor": 5,
-      "price": 8667300.0,
-      "original_price": "10196823.00",
-      "dvizh_min_mortgage": 17402,
-      "min_mortgage": 2787,
-      "discount": false,
-      "tags": [
-        "военная ипотека"
-      ],
-      "booking_days": 2,
-      "finishing": "С отделкой",
-      "assignment": false,
-      "leasing": false,
-      "auction": false,
-      "project": 32,
-      "project_name": "ПЛЮС Пулковский, сити-квартал",
-      "project_slug": "plus-pulkovskij",
-      "building": "11",
-      "section": null,
-      "completion_year": 2027,
-      "completion_quarter": 2,
-      "project_class": "Комфорт",
-      "plan": "https://storage.yandexcloud.net/psk-media/media/p/p/3b0756a9ee4c6e1256e57ad59cf382944065ed40.svg",
-      "floor_plan": "https://storage.yandexcloud.net/psk-media/media/b/f/p/bede1f6f1d8e7daee62417637916006f8a741fc5.svg"
     },
     {
       "id": 395410,
@@ -11761,7 +11728,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -11860,7 +11827,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 5,
+      "booking_days": 4,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -12058,7 +12025,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 12,
+      "booking_days": 11,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -12485,7 +12452,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 11,
+      "booking_days": 10,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -12551,7 +12518,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 6,
+      "booking_days": 5,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -13044,7 +13011,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -13737,7 +13704,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -14529,7 +14496,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -14626,7 +14593,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 6,
+      "booking_days": 5,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -14875,7 +14842,7 @@
       "id": 139316,
       "number": "89",
       "type": "flat",
-      "status": "Бронь",
+      "status": "Свободно",
       "rooms": 1,
       "area": 37.6,
       "floor": 2,
@@ -14908,7 +14875,7 @@
       "id": 139582,
       "number": "132",
       "type": "flat",
-      "status": "Бронь",
+      "status": "Свободно",
       "rooms": 1,
       "area": 36.7,
       "floor": 3,
@@ -14921,7 +14888,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 11,
+      "booking_days": null,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -15119,7 +15086,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": null,
+      "booking_days": 13,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -15249,7 +15216,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 13,
+      "booking_days": 12,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -15569,7 +15536,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 11,
+      "booking_days": 10,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -15701,7 +15668,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 2,
+      "booking_days": 1,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -16015,7 +15982,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": null,
+      "booking_days": 1,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -16316,7 +16283,7 @@
       "id": 336391,
       "number": "558",
       "type": "apartments",
-      "status": "Свободно",
+      "status": "Бронь",
       "rooms": 2,
       "area": 38.4,
       "floor": 5,
@@ -16329,7 +16296,7 @@
       "tags": [
         "Рассрочка"
       ],
-      "booking_days": null,
+      "booking_days": 1,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -18370,7 +18337,7 @@
       "max_floor": 13,
       "price": 12018944.0,
       "original_price": "14139934.00",
-      "dvizh_min_mortgage": 24012,
+      "dvizh_min_mortgage": 24131,
       "min_mortgage": null,
       "discount": false,
       "tags": [],
@@ -18401,7 +18368,7 @@
       "max_floor": 13,
       "price": 12043654.0,
       "original_price": "14169004.00",
-      "dvizh_min_mortgage": 24062,
+      "dvizh_min_mortgage": 24181,
       "min_mortgage": null,
       "discount": false,
       "tags": [],
@@ -19337,7 +19304,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 11,
+      "booking_days": 10,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -20153,37 +20120,6 @@
       "floor_plan": "https://storage.yandexcloud.net/psk-media/media/b/f/p/b7359dd283813f6050bc734447e0f54b1e254f1b.svg"
     },
     {
-      "id": 415708,
-      "number": "123",
-      "type": "flat",
-      "status": "Бронь",
-      "rooms": 1,
-      "area": 41.66,
-      "floor": 13,
-      "max_floor": 25,
-      "price": 12587569.0,
-      "original_price": "14808904.00",
-      "dvizh_min_mortgage": 25273,
-      "min_mortgage": null,
-      "discount": false,
-      "tags": [],
-      "booking_days": 1,
-      "finishing": "С отделкой",
-      "assignment": false,
-      "leasing": false,
-      "auction": false,
-      "project": 43,
-      "project_name": "«Сезоны», видовой комплекс",
-      "project_slug": "sezony-vidovoj-kompleks",
-      "building": "622",
-      "section": null,
-      "completion_year": 2028,
-      "completion_quarter": 2,
-      "project_class": "Комфорт",
-      "plan": "https://storage.yandexcloud.net/psk-media/media/p/p/9650a8d5221fe0c871e53da4bc2beab672bab15e.svg",
-      "floor_plan": "https://storage.yandexcloud.net/psk-media/media/b/f/p/a85bb19d665ab5dd19d2367fb0a2c44a7f1fc9f5.svg"
-    },
-    {
       "id": 395281,
       "number": "21",
       "type": "flat",
@@ -20679,7 +20615,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 12,
+      "booking_days": 11,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -22124,7 +22060,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 5,
+      "booking_days": 4,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -22931,7 +22867,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -23470,7 +23406,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -23565,7 +23501,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 44,
+      "booking_days": 43,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -23953,7 +23889,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -27400,7 +27336,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 12,
+      "booking_days": 11,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -28296,7 +28232,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": null,
+      "booking_days": 1,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -32400,7 +32336,7 @@
       "id": 415453,
       "number": "115",
       "type": "flat",
-      "status": "Свободно",
+      "status": "Бронь",
       "rooms": 2,
       "area": 61.37,
       "floor": 12,
@@ -32411,7 +32347,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": null,
+      "booking_days": 13,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -33816,6 +33752,37 @@
       "floor_plan": "https://storage.yandexcloud.net/psk-media/media/b/f/p/a10c524ba8a0fb54f0028d931158296ddaf92ad1.svg"
     },
     {
+      "id": 398460,
+      "number": "660",
+      "type": "flat",
+      "status": "Бронь",
+      "rooms": 1,
+      "area": 36.04,
+      "floor": 7,
+      "max_floor": 13,
+      "price": 18248601.72,
+      "original_price": "21468943.20",
+      "dvizh_min_mortgage": 36639,
+      "min_mortgage": null,
+      "discount": false,
+      "tags": [],
+      "booking_days": 6,
+      "finishing": "С отделкой",
+      "assignment": false,
+      "leasing": false,
+      "auction": false,
+      "project": 39,
+      "project_name": "«РЕСПЕКТ», жилой квартал",
+      "project_slug": "zhk-respect",
+      "building": "3",
+      "section": 134,
+      "completion_year": 2027,
+      "completion_quarter": 4,
+      "project_class": "Комфорт",
+      "plan": "https://storage.yandexcloud.net/psk-media/media/p/p/cc1ead51405ce4c301d64ea2c8d43e185d841f62.svg",
+      "floor_plan": "https://storage.yandexcloud.net/psk-media/media/b/f/p/34797434b5d23947e69e6ec2368413d245627d3f.svg"
+    },
+    {
       "id": 415291,
       "number": "163",
       "type": "flat",
@@ -35162,7 +35129,7 @@
       "tags": [
         "военная ипотека"
       ],
-      "booking_days": 22,
+      "booking_days": 21,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -37296,7 +37263,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 60,
+      "booking_days": 59,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -37717,7 +37684,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 23,
+      "booking_days": 22,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -38070,7 +38037,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 1,
+      "booking_days": 6,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -38693,7 +38660,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 5,
+      "booking_days": 4,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -39259,6 +39226,39 @@
       "project_class": "Бизнес",
       "plan": "https://storage.yandexcloud.net/psk-media/media/p/p/3ee1a9b8136aea2647b85e9f3fda4dd085ce41fb.svg",
       "floor_plan": "https://storage.yandexcloud.net/psk-media/media/b/f/p/c51db80416b84c3e7f3eaf283b5e49e2bf2dd6c4.svg"
+    },
+    {
+      "id": 401765,
+      "number": "203",
+      "type": "flat",
+      "status": "Бронь",
+      "rooms": 1,
+      "area": 40.93,
+      "floor": 12,
+      "max_floor": 12,
+      "price": 19097810.09,
+      "original_price": "22468011.88",
+      "dvizh_min_mortgage": 38344,
+      "min_mortgage": null,
+      "discount": false,
+      "tags": [
+        "Рассрочка на 3 года"
+      ],
+      "booking_days": 1,
+      "finishing": "Без отделки",
+      "assignment": false,
+      "leasing": false,
+      "auction": false,
+      "project": 42,
+      "project_name": "«Галерная гавань», жилой комплекс",
+      "project_slug": "galernaya-gavan",
+      "building": "3",
+      "section": null,
+      "completion_year": 2028,
+      "completion_quarter": 3,
+      "project_class": "Бизнес",
+      "plan": "https://storage.yandexcloud.net/psk-media/media/p/p/05bb2d9d162b0cdcf206fe61cb731996d5cb5f34.svg",
+      "floor_plan": "https://storage.yandexcloud.net/psk-media/media/b/f/p/3b9e8664a8a3807fab5e6b949b98621f127cfd6a.svg"
     },
     {
       "id": 401679,
@@ -40601,7 +40601,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 5,
+      "booking_days": 4,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -42181,7 +42181,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -44881,7 +44881,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 2,
+      "booking_days": 1,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -45207,7 +45207,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 11,
+      "booking_days": 10,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -45271,7 +45271,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 5,
+      "booking_days": 4,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -45717,7 +45717,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 13,
+      "booking_days": 12,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -46320,7 +46320,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 42,
+      "booking_days": 41,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -46913,6 +46913,39 @@
       "floor_plan": "https://storage.yandexcloud.net/psk-media/media/b/f/p/3c42c4861ef430d2254ace98cc206d65a9963bd9.svg"
     },
     {
+      "id": 139632,
+      "number": "182",
+      "type": "flat",
+      "status": "Свободно",
+      "rooms": 3,
+      "area": 77.0,
+      "floor": 4,
+      "max_floor": 5,
+      "price": 20713000.0,
+      "original_price": "23144445.00",
+      "dvizh_min_mortgage": 41587,
+      "min_mortgage": null,
+      "discount": false,
+      "tags": [
+        "военная ипотека"
+      ],
+      "booking_days": null,
+      "finishing": "С отделкой",
+      "assignment": false,
+      "leasing": false,
+      "auction": false,
+      "project": 32,
+      "project_name": "ПЛЮС Пулковский, сити-квартал",
+      "project_slug": "plus-pulkovskij",
+      "building": "2",
+      "section": null,
+      "completion_year": 2025,
+      "completion_quarter": 4,
+      "project_class": "Комфорт",
+      "plan": "https://storage.yandexcloud.net/psk-media/media/p/p/a1970a73e65ae5c49614b517bc53919e532fa597.svg",
+      "floor_plan": "https://storage.yandexcloud.net/psk-media/media/b/f/p/d66d1f933c23a42ca15ad0aa0652899f1d3ba35f.svg"
+    },
+    {
       "id": 374524,
       "number": "440",
       "type": "flat",
@@ -47059,7 +47092,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 7,
+      "booking_days": 6,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -47121,7 +47154,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 13,
+      "booking_days": 12,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -48581,7 +48614,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -49188,7 +49221,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 78,
+      "booking_days": 77,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -50461,7 +50494,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 11,
+      "booking_days": 10,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -51081,7 +51114,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 13,
+      "booking_days": 12,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -51566,7 +51599,7 @@
       "id": 338935,
       "number": "14",
       "type": "flat",
-      "status": "Свободно",
+      "status": "Бронь",
       "rooms": 2,
       "area": 55.88,
       "floor": 3,
@@ -51577,7 +51610,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": null,
+      "booking_days": 1,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -52387,7 +52420,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 8,
+      "booking_days": 7,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -52792,7 +52825,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 6,
+      "booking_days": 5,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -53048,7 +53081,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 20,
+      "booking_days": 19,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -53333,7 +53366,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 6,
+      "booking_days": 5,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -53589,7 +53622,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": null,
+      "booking_days": 1,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -53684,7 +53717,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 22,
+      "booking_days": 21,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -53810,7 +53843,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 22,
+      "booking_days": 21,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -54093,7 +54126,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 56,
+      "booking_days": 55,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -55965,7 +55998,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 2,
+      "booking_days": 1,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -56109,7 +56142,7 @@
       "id": 146748,
       "number": "667",
       "type": "flat",
-      "status": "Бронь",
+      "status": "Свободно",
       "rooms": 2,
       "area": 59.3,
       "floor": 3,
@@ -56283,7 +56316,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 5,
+      "booking_days": 4,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -56444,7 +56477,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 11,
+      "booking_days": 10,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -56636,7 +56669,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -56766,7 +56799,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 71,
+      "booking_days": 70,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -57992,7 +58025,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -58091,7 +58124,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 8,
+      "booking_days": 7,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -58124,7 +58157,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 9,
+      "booking_days": 8,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -58221,7 +58254,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 11,
+      "booking_days": 10,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -59230,7 +59263,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "С отделкой",
       "assignment": false,
       "leasing": false,
@@ -61230,7 +61263,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 8,
+      "booking_days": 7,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -62751,7 +62784,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 11,
+      "booking_days": 10,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -63775,7 +63808,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 20,
+      "booking_days": 19,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -63965,7 +63998,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -64316,7 +64349,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 5,
+      "booking_days": 4,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -64985,7 +65018,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -65398,7 +65431,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 11,
+      "booking_days": 10,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -65749,7 +65782,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 10,
+      "booking_days": 9,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -66005,7 +66038,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 38,
+      "booking_days": 37,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -66325,7 +66358,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 11,
+      "booking_days": 10,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -66457,7 +66490,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 2,
+      "booking_days": 1,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -66490,7 +66523,7 @@
       "tags": [
         "Выгодная рассрочка"
       ],
-      "booking_days": 5,
+      "booking_days": 4,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -66865,7 +66898,7 @@
       "id": 401828,
       "number": "266",
       "type": "flat",
-      "status": "Бронь",
+      "status": "Свободно",
       "rooms": 3,
       "area": 85.0,
       "floor": 9,
@@ -68255,7 +68288,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 8,
+      "booking_days": 1,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -68515,7 +68548,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 59,
+      "booking_days": 58,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -68548,7 +68581,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": 4,
+      "booking_days": 11,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -68678,7 +68711,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 70,
+      "booking_days": 69,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -69524,7 +69557,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 13,
+      "booking_days": 12,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -69850,7 +69883,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 78,
+      "booking_days": 77,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -69881,7 +69914,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 75,
+      "booking_days": 74,
       "finishing": "Предчистовая",
       "assignment": false,
       "leasing": false,
@@ -70033,7 +70066,7 @@
       "id": 432156,
       "number": "343",
       "type": "flat",
-      "status": "Свободно",
+      "status": "Бронь",
       "rooms": 2,
       "area": 63.61,
       "floor": 5,
@@ -70044,7 +70077,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": null,
+      "booking_days": 1,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -70161,7 +70194,7 @@
       "id": 401964,
       "number": "402",
       "type": "flat",
-      "status": "Свободно",
+      "status": "Бронь",
       "rooms": 2,
       "area": 68.47,
       "floor": 11,
@@ -70174,7 +70207,7 @@
       "tags": [
         "Рассрочка на 3 года"
       ],
-      "booking_days": null,
+      "booking_days": 1,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -71076,7 +71109,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -73210,7 +73243,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 51,
+      "booking_days": 50,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -73480,7 +73513,7 @@
       "id": 431913,
       "number": "106",
       "type": "flat",
-      "status": "Свободно",
+      "status": "Бронь",
       "rooms": 3,
       "area": 92.45,
       "floor": 3,
@@ -73491,7 +73524,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": null,
+      "booking_days": 1,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -73617,7 +73650,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 5,
+      "booking_days": 4,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -75142,7 +75175,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": null,
+      "booking_days": 6,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -75204,7 +75237,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": null,
+      "booking_days": 6,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -75235,7 +75268,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": null,
+      "booking_days": 6,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -75390,7 +75423,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 5,
+      "booking_days": 4,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -75545,7 +75578,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 4,
+      "booking_days": 3,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -75824,7 +75857,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 9,
+      "booking_days": 8,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -76291,7 +76324,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -76353,7 +76386,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 3,
+      "booking_days": 2,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
@@ -76446,7 +76479,7 @@
       "min_mortgage": null,
       "discount": false,
       "tags": [],
-      "booking_days": 1,
+      "booking_days": null,
       "finishing": "Без отделки",
       "assignment": false,
       "leasing": false,
