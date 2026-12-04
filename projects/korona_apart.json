@@ -32,7 +32,7 @@
     "checked": "2026-10-20"
   },
   "min_price": {
-    "value": 46500000.0,
+    "value": 46500000,
     "currency": "RUB",
     "source": "psk-info-api /api/projects/ (min_price)",
     "checked": "2026-10-20",
@@ -75,7 +75,7 @@
     "api/availability.json"
   ],
   "conditions_status": "актуально",
-  "conditions_as_of": "2026-11-06",
+  "conditions_as_of": "2026-12-02",
   "developer_legal": null,
   "developer_inn": null,
   "utp_manual": {
