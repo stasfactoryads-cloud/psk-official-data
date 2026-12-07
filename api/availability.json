@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-06T14:05:55+00:00",
+  "generated_at": "2026-12-07T16:32:42+00:00",
   "source": "https://psk-info.ru/api/flats/",
   "totals": {
-    "total": 2387,
-    "free": 2249,
-    "reserved": 138,
+    "total": 2383,
+    "free": 2244,
+    "reserved": 139,
     "other": 0
   },
   "projects": {
     "assambleya-klubnyj-kvartal": {
       "project_name": "«Ассамблея», клубный квартал",
       "total": 478,
-      "free": 470,
-      "reserved": 8,
+      "free": 469,
+      "reserved": 9,
       "other": 0,
-      "free_share_pct": 98.3,
+      "free_share_pct": 98.1,
       "free_min_price": 13364147.36,
       "free_by_rooms": {
         "0": 92,
-        "1": 170,
+        "1": 169,
         "2": 146,
         "3": 62
       }
     },
     "zhk-respect": {
       "project_name": "«РЕСПЕКТ», жилой квартал",
-      "total": 470,
+      "total": 469,
       "free": 445,
-      "reserved": 25,
+      "reserved": 24,
       "other": 0,
-      "free_share_pct": 94.7,
+      "free_share_pct": 94.9,
       "free_min_price": 11635252.2,
       "free_by_rooms": {
         "0": 74,
@@ -47,19 +47,19 @@
       "free_share_pct": 93.0,
       "free_min_price": 5644080.0,
       "free_by_rooms": {
-        "0": 107,
-        "1": 146,
+        "0": 108,
+        "1": 145,
         "2": 78,
         "3": 42
       }
     },
     "sezony-vidovoj-kompleks": {
       "project_name": "«Сезоны», видовой комплекс",
-      "total": 260,
+      "total": 259,
       "free": 247,
-      "reserved": 13,
+      "reserved": 12,
       "other": 0,
-      "free_share_pct": 95.0,
+      "free_share_pct": 95.4,
       "free_min_price": 6938883.0,
       "free_by_rooms": {
         "0": 50,
@@ -70,17 +70,17 @@
     },
     "galernaya-gavan": {
       "project_name": "«Галерная гавань», жилой комплекс",
-      "total": 216,
-      "free": 193,
+      "total": 214,
+      "free": 191,
       "reserved": 23,
       "other": 0,
-      "free_share_pct": 89.4,
+      "free_share_pct": 89.3,
       "free_min_price": 14445317.03,
       "free_by_rooms": {
         "0": 9,
         "1": 55,
-        "2": 86,
-        "3": 36,
+        "2": 83,
+        "3": 37,
         "4": 7
       }
     },
@@ -119,13 +119,13 @@
     "industrial-avenir": {
       "project_name": "Апарт‐отель Industrial AVENIR",
       "total": 114,
-      "free": 105,
-      "reserved": 9,
+      "free": 103,
+      "reserved": 11,
       "other": 0,
-      "free_share_pct": 92.1,
+      "free_share_pct": 90.4,
       "free_min_price": 5656819.35,
       "free_by_rooms": {
-        "0": 103,
+        "0": 101,
         "2": 2
       }
     },
@@ -152,8 +152,8 @@
       "free_by_rooms": {
         "1": 1,
         "2": 8,
-        "3": 4,
-        "4": 5
+        "3": 5,
+        "4": 4
       }
     },
     "korona": {
