@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T16:32:42+00:00",
+  "generated_at": "2026-12-08T16:07:20+00:00",
   "source": "https://psk-info.ru/api/flats/",
   "totals": {
-    "total": 2383,
-    "free": 2244,
-    "reserved": 139,
+    "total": 2377,
+    "free": 2234,
+    "reserved": 143,
     "other": 0
   },
   "projects": {
@@ -19,67 +19,67 @@
       "free_by_rooms": {
         "0": 92,
         "1": 169,
-        "2": 146,
-        "3": 62
+        "2": 147,
+        "3": 61
       }
     },
     "zhk-respect": {
       "project_name": "«РЕСПЕКТ», жилой квартал",
-      "total": 469,
+      "total": 468,
       "free": 445,
-      "reserved": 24,
+      "reserved": 23,
       "other": 0,
-      "free_share_pct": 94.9,
+      "free_share_pct": 95.1,
       "free_min_price": 11635252.2,
       "free_by_rooms": {
-        "0": 74,
+        "0": 75,
         "1": 163,
         "2": 149,
-        "3": 59
+        "3": 58
       }
     },
     "plus-pulkovskij": {
       "project_name": "ПЛЮС Пулковский, сити-квартал",
       "total": 401,
-      "free": 373,
-      "reserved": 28,
+      "free": 365,
+      "reserved": 36,
       "other": 0,
-      "free_share_pct": 93.0,
+      "free_share_pct": 91.0,
       "free_min_price": 5644080.0,
       "free_by_rooms": {
-        "0": 108,
-        "1": 145,
-        "2": 78,
-        "3": 42
+        "0": 107,
+        "1": 142,
+        "2": 75,
+        "3": 41
       }
     },
     "sezony-vidovoj-kompleks": {
       "project_name": "«Сезоны», видовой комплекс",
-      "total": 259,
-      "free": 247,
-      "reserved": 12,
+      "total": 258,
+      "free": 245,
+      "reserved": 13,
       "other": 0,
-      "free_share_pct": 95.4,
+      "free_share_pct": 95.0,
       "free_min_price": 6938883.0,
       "free_by_rooms": {
         "0": 50,
-        "1": 58,
+        "1": 56,
         "2": 71,
         "3": 68
       }
     },
     "galernaya-gavan": {
       "project_name": "«Галерная гавань», жилой комплекс",
-      "total": 214,
-      "free": 191,
-      "reserved": 23,
+      "total": 211,
+      "free": 194,
+      "reserved": 17,
       "other": 0,
-      "free_share_pct": 89.3,
+      "free_share_pct": 91.9,
       "free_min_price": 14445317.03,
       "free_by_rooms": {
         "0": 9,
-        "1": 55,
-        "2": 83,
+        "1": 57,
+        "2": 84,
         "3": 37,
         "4": 7
       }
@@ -87,14 +87,14 @@
     "optimist-zhiloj-kompleks": {
       "project_name": "«Оптимист», жилой комплекс",
       "total": 191,
-      "free": 187,
-      "reserved": 4,
+      "free": 185,
+      "reserved": 6,
       "other": 0,
-      "free_share_pct": 97.9,
+      "free_share_pct": 96.9,
       "free_min_price": 9615359.0,
       "free_by_rooms": {
-        "0": 24,
-        "1": 76,
+        "0": 23,
+        "1": 75,
         "2": 60,
         "3": 24,
         "4": 3
@@ -103,30 +103,29 @@
     "akvatoriya-premialnyj-dom": {
       "project_name": "«Акватория», премиальный дом",
       "total": 167,
-      "free": 156,
-      "reserved": 11,
+      "free": 154,
+      "reserved": 13,
       "other": 0,
-      "free_share_pct": 93.4,
+      "free_share_pct": 92.2,
       "free_min_price": 23694336.0,
       "free_by_rooms": {
         "1": 30,
         "2": 48,
         "3": 66,
-        "4": 11,
-        "5": 1
+        "4": 10
       }
     },
     "industrial-avenir": {
       "project_name": "Апарт‐отель Industrial AVENIR",
-      "total": 114,
-      "free": 103,
+      "total": 113,
+      "free": 102,
       "reserved": 11,
       "other": 0,
-      "free_share_pct": 90.4,
+      "free_share_pct": 90.3,
       "free_min_price": 5656819.35,
       "free_by_rooms": {
         "0": 101,
-        "2": 2
+        "2": 1
       }
     },
     "ladozhsky": {
@@ -144,14 +143,14 @@
     "bakunina33": {
       "project_name": "BAKUNINA 33, клубный дом",
       "total": 23,
-      "free": 18,
-      "reserved": 5,
+      "free": 19,
+      "reserved": 4,
       "other": 0,
-      "free_share_pct": 78.3,
+      "free_share_pct": 82.6,
       "free_min_price": 34230000.0,
       "free_by_rooms": {
         "1": 1,
-        "2": 8,
+        "2": 9,
         "3": 5,
         "4": 4
       }
@@ -159,13 +158,13 @@
     "korona": {
       "project_name": "«Северная корона», квартиры - резиденции",
       "total": 12,
-      "free": 4,
-      "reserved": 8,
+      "free": 5,
+      "reserved": 7,
       "other": 0,
-      "free_share_pct": 33.3,
+      "free_share_pct": 41.7,
       "free_min_price": 50180000.0,
       "free_by_rooms": {
-        "3": 2,
+        "3": 3,
         "2": 2
       }
     },

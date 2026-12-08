@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:33:24+00:00",
+  "generated_at": "2026-12-08T16:08:07+00:00",
   "repository": "https://github.com/stasfactoryads-cloud/psk-official-data",
   "base_url": "https://raw.githubusercontent.com/stasfactoryads-cloud/psk-official-data/main/api/",
   "alerts": [
@@ -22,7 +22,7 @@
       "title": "Проекты: цены, ипотека, рассрочка, статусы",
       "description": "Структурные данные по проектам с источником и статусом проверки каждого поля. Ручные правки отдела продаж — в manual_overrides.",
       "url": "https://raw.githubusercontent.com/stasfactoryads-cloud/psk-official-data/main/api/projects.json",
-      "generated_at": "2026-12-07T16:33:24+00:00",
+      "generated_at": "2026-12-08T16:08:07+00:00",
       "count": 13
     },
     {
@@ -30,7 +30,7 @@
       "title": "Маркетинг: описания, УТП, фото и видео",
       "description": "Текст о проекте, преимущества, инфраструктура, прямые ссылки на фото (media.photos) и видео (media.videos).",
       "url": "https://raw.githubusercontent.com/stasfactoryads-cloud/psk-official-data/main/api/marketing.json",
-      "generated_at": "2026-12-07T16:32:56+00:00",
+      "generated_at": "2026-12-08T16:07:39+00:00",
       "count": 12
     },
     {
@@ -38,19 +38,19 @@
       "title": "Каталог лотов: все квартиры",
       "description": "Все квартиры по всем проектам: цена, площадь, этаж, статус, ипотечный платёж, планировка.",
       "url": "https://raw.githubusercontent.com/stasfactoryads-cloud/psk-official-data/main/api/flats.json",
-      "generated_at": "2026-12-07T16:32:42+00:00",
-      "count": 2383
+      "generated_at": "2026-12-08T16:07:20+00:00",
+      "count": 2377
     },
     {
       "file": "availability.json",
       "title": "Срез наличия: в продаже и в броне",
       "description": "Свободно и в броне по каждому проекту и по каталогу в целом, минимальная цена свободного лота.",
       "url": "https://raw.githubusercontent.com/stasfactoryads-cloud/psk-official-data/main/api/availability.json",
-      "generated_at": "2026-12-07T16:32:42+00:00",
+      "generated_at": "2026-12-08T16:07:20+00:00",
       "totals": {
-        "total": 2383,
-        "free": 2244,
-        "reserved": 139,
+        "total": 2377,
+        "free": 2234,
+        "reserved": 143,
         "other": 0
       }
     },
@@ -66,7 +66,7 @@
       "title": "Лендинги: посадочные страницы проектов",
       "description": "Все посадочные страницы по проектам, ссылки проверены запросом (HTTP-статус). Обновляется ежедневно.",
       "url": "https://raw.githubusercontent.com/stasfactoryads-cloud/psk-official-data/main/api/landings.json",
-      "generated_at": "2026-12-07T16:33:24+00:00"
+      "generated_at": "2026-12-08T16:08:07+00:00"
     },
     {
       "file": "useful.json",
@@ -81,7 +81,7 @@
       "title": "УТП проектов",
       "description": "Короткие УТП по каждому проекту: расположение, транспорт, квартиры, минимальная цена, особенности, условия покупки, застройщик.",
       "url": "https://raw.githubusercontent.com/stasfactoryads-cloud/psk-official-data/main/api/utp.json",
-      "generated_at": "2026-12-07T16:33:24+00:00"
+      "generated_at": "2026-12-08T16:08:07+00:00"
     }
   ]
 }
