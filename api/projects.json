@@ -1,5 +1,5 @@
 {
-  "conditions_status": "актуально",
+  "conditions_status": "устарело",
   "conditions_documents": [
     {
       "file": "Условия продаж (КОМФОРТ) 02 декабря 2026.xlsx",
@@ -88,7 +88,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-09T09:51:22+00:00",
+  "generated_at": "2026-12-09T18:37:39+00:00",
   "count": 13,
   "projects": [
     {
@@ -522,7 +522,7 @@
       ],
       "landing_urls_checked": "2026-10-21",
       "conditions_status": "актуально",
-      "conditions_as_of": "2026-12-02",
+      "conditions_as_of": "2026-12-09",
       "developer_legal": "ООО СЗ АТТИК",
       "developer_inn": "7801344214",
       "developer_legal_source": "Единый реестр застройщиков (наш.дом.рф), группа компаний ПСК",
@@ -1311,7 +1311,7 @@
       ],
       "landing_urls_checked": "2026-10-21",
       "conditions_status": "актуально",
-      "conditions_as_of": "2026-12-02",
+      "conditions_as_of": "2026-12-09",
       "developer_legal": "ООО СЗ «ПРОЕКТ-С-37»",
       "developer_inn": "7840108725",
       "developer_legal_source": "Единый реестр застройщиков (наш.дом.рф), группа компаний ПСК",
@@ -1741,7 +1741,7 @@
         "api/availability.json"
       ],
       "conditions_status": "актуально",
-      "conditions_as_of": "2026-12-02",
+      "conditions_as_of": "2026-12-09",
       "developer_legal": null,
       "developer_inn": null,
       "utp_manual": {
@@ -2086,7 +2086,7 @@
         },
         {
           "title": "Минимальная цена",
-          "text": "от 50,2 млн ₽ за свободную квартиру"
+          "text": "от 67,3 млн ₽ за свободную квартиру"
         },
         {
           "title": "Особенности",
@@ -2225,6 +2225,14 @@
           "text": "м. Петроградская"
         },
         {
+          "title": "Квартиры",
+          "text": "1 квартира в проекте"
+        },
+        {
+          "title": "Минимальная цена",
+          "text": "от 49,8 млн ₽ за свободную квартиру"
+        },
+        {
           "title": "Особенности",
           "text": "апартаменты с террасами; дом с историей"
         },
@@ -2350,7 +2358,7 @@
         "https://ladoczsky.avenirspb.ru/"
       ],
       "conditions_status": "актуально",
-      "conditions_as_of": "2026-12-02",
+      "conditions_as_of": "2026-12-09",
       "developer_legal": "ООО СЗ ИНВЕСТПРОЕКТ",
       "developer_inn": "7806297550",
       "developer_legal_source": "Единый реестр застройщиков (наш.дом.рф), группа компаний ПСК",
@@ -2733,7 +2741,7 @@
         }
       ],
       "conditions_status": "актуально",
-      "conditions_as_of": "2026-12-02",
+      "conditions_as_of": "2026-12-09",
       "landing_urls_checked": "2026-10-21",
       "developer_legal": "ООО СЗ КСС-ЗАПАД",
       "developer_inn": "7843309807",
@@ -3082,7 +3090,7 @@
         "api/availability.json"
       ],
       "conditions_status": "актуально",
-      "conditions_as_of": "2026-12-02",
+      "conditions_as_of": "2026-12-09",
       "landing_urls": [
         "https://pulkovsky.plus/dom/"
       ],
@@ -3879,7 +3887,7 @@
         },
         {
           "title": "Квартиры",
-          "text": "401 квартира в проекте"
+          "text": "400 квартир в проекте"
         },
         {
           "title": "Минимальная цена",
@@ -3984,7 +3992,7 @@
         "https://psk-info.ru/projects/sezony-vidovoj-kompleks"
       ],
       "conditions_status": "актуально",
-      "conditions_as_of": "2026-12-02",
+      "conditions_as_of": "2026-12-09",
       "landing_urls_checked": "2026-10-21",
       "developer_legal": "ООО СЗ ПОРТАЛ",
       "developer_inn": "7813298435",
@@ -4250,7 +4258,7 @@
         },
         {
           "title": "Квартиры",
-          "text": "258 квартир в проекте"
+          "text": "257 квартир в проекте"
         },
         {
           "title": "Минимальная цена",
@@ -4365,7 +4373,7 @@
         ]
       },
       "conditions_status": "актуально",
-      "conditions_as_of": "2026-12-02",
+      "conditions_as_of": "2026-12-09",
       "developer_legal": "ООО СЗ ВИКТОРИЯ",
       "developer_inn": "7804434152",
       "developer_legal_source": "Единый реестр застройщиков (наш.дом.рф), группа компаний ПСК",
