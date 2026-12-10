@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:37:07+00:00",
+  "generated_at": "2026-12-10T20:28:31+00:00",
   "source": "https://psk-info.ru/api/projects/<slug>/",
   "count": 12,
   "projects": {
@@ -345,7 +345,7 @@
         "released": false,
         "sellable": true,
         "is_coming": false,
-        "completion_percent": 48
+        "completion_percent": 55
       },
       "min_price": "13364147.36",
       "landing_url": "https://assambleya.psk-info.ru/",
@@ -604,7 +604,7 @@
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/293f6be40d97b9ed44ba3ba11865fc5ee42776f1.jpg",
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/039883b341449f5f50052feba0eebba7f0e1950b.jpg"
         ],
-        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/7bed661c06ad6b4fe2e5438a0a448a5a7ffc772b.jpg",
+        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/543354373c7ad0f89513271d526dc3156e81694e.jpg",
         "logo": "https://storage.yandexcloud.net/psk-media/media/p/p/g/d63bbd1e6e72bc86bb0dc3af053e736ed50238d9.svg",
         "facade_or_plan_images": [
           "https://storage.yandexcloud.net/psk-media/media/p/p/g/fc83c2cfd81b7a67a8163924dc269e6a35012287.jpg",
@@ -963,7 +963,7 @@
         "released": false,
         "sellable": true,
         "is_coming": false,
-        "completion_percent": 2
+        "completion_percent": 3
       },
       "min_price": "9615359.00",
       "landing_url": "https://optimist.psk-info.ru/",
@@ -1200,7 +1200,7 @@
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/4b6cff1d7565d7b59a6e697fb6c7d3ca232d91e0.jpg",
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/907ea229905039b9d65741b87a9abd059a3694cf.jpg"
         ],
-        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/9011b3553b57a5a9bca99af7bfa0dc28e995a001.jpg",
+        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/06187fc90f2cc7217137662df3718f7250a7dd41.jpg",
         "logo": "https://storage.yandexcloud.net/psk-media/media/p/p/g/952858861cb9dcb54532a455c23bd52162da2505.png",
         "facade_or_plan_images": [
           "https://storage.yandexcloud.net/psk-media/media/p/p/g/429a90f50596538812a297ba411617bcdbfe8dfc.jpg",

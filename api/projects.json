@@ -19,7 +19,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-10T18:50:39+00:00",
+  "generated_at": "2026-12-10T20:29:05+00:00",
   "count": 13,
   "projects": [
     {
@@ -104,7 +104,8 @@
         "https://aqua.psk-info.ru",
         "https://aqua.psk-info.ru/",
         "https://akvatoria-dom.mrqz.me/",
-        "https://mrqz.me/6a548fb949901400194729fd"
+        "https://mrqz.me/6a548fb949901400194729fd",
+        "https://promo.psk-info.ru/"
       ],
       "landing_urls_checked": "2026-10-21",
       "conditions_status": "актуально",
@@ -343,7 +344,7 @@
         },
         {
           "title": "Квартиры",
-          "text": "167 квартир в проекте"
+          "text": "170 квартир в проекте"
         },
         {
           "title": "Минимальная цена",
@@ -1684,7 +1685,10 @@
         ]
       },
       "landing_urls": [
-        "https://industrialavenir.ru/"
+        "https://industrialavenir.ru/",
+        "https://mrqz.me/invest-industrial",
+        "https://mrqz.me/Industrial-live",
+        "https://industrialavenir.mrqz.me/"
       ],
       "conditions": {
         "mortgage": [
@@ -1849,7 +1853,7 @@
         },
         {
           "title": "Квартиры",
-          "text": "113 квартир в проекте"
+          "text": "112 квартир в проекте"
         },
         {
           "title": "Минимальная цена",
@@ -2286,7 +2290,8 @@
         }
       },
       "landing_urls": [
-        "https://ladoczsky.avenirspb.ru/"
+        "https://ladoczsky.avenirspb.ru/",
+        "https://ladoczsky.avenirspb.ru/live"
       ],
       "conditions_status": "актуально",
       "conditions_as_of": "2026-12-09",
@@ -2440,7 +2445,7 @@
         },
         {
           "title": "Минимальная цена",
-          "text": "от 6,9 млн ₽ за свободную квартиру"
+          "text": "от 6,1 млн ₽ за свободную квартиру"
         },
         {
           "title": "Особенности",
@@ -2920,7 +2925,7 @@
         },
         {
           "title": "Квартиры",
-          "text": "191 квартира в проекте"
+          "text": "190 квартир в проекте"
         },
         {
           "title": "Минимальная цена",
@@ -3818,7 +3823,7 @@
         },
         {
           "title": "Квартиры",
-          "text": "400 квартир в проекте"
+          "text": "397 квартир в проекте"
         },
         {
           "title": "Минимальная цена",
@@ -3920,7 +3925,8 @@
       ],
       "landing_urls": [
         "https://sezony.psk-info.ru/",
-        "https://psk-info.ru/projects/sezony-vidovoj-kompleks"
+        "https://psk-info.ru/projects/sezony-vidovoj-kompleks",
+        "https://sezony-psk.tilda.ws/"
       ],
       "conditions_status": "актуально",
       "conditions_as_of": "2026-12-09",
