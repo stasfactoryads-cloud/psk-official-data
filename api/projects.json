@@ -1,75 +1,6 @@
 {
-  "conditions_status": "устарело",
+  "conditions_status": "актуально",
   "conditions_documents": [
-    {
-      "file": "Условия продаж (КОМФОРТ) 02 декабря 2026.xlsx",
-      "as_of": "2026-12-02",
-      "status": "устарело",
-      "sheets": [
-        {
-          "sheet": "Программы по ипотеке с 01.12.26",
-          "section": "mortgage",
-          "rows_taken": 167
-        },
-        {
-          "sheet": "ИПОТЕКА",
-          "section": "mortgage",
-          "rows_taken": 41
-        },
-        {
-          "sheet": "Условия выдачи Ипотеки(СИ)",
-          "section": "mortgage",
-          "rows_taken": 99
-        },
-        {
-          "sheet": "АКЦИИ",
-          "section": "promotions",
-          "rows_taken": 104
-        },
-        {
-          "sheet": "РАССРОЧКИ",
-          "section": "installment",
-          "rows_taken": 44
-        },
-        {
-          "sheet": "ММ_Келлеры",
-          "section": "parking_storage",
-          "rows_taken": 22
-        },
-        {
-          "sheet": "КП",
-          "section": "commercial",
-          "rows_taken": 10
-        }
-      ]
-    },
-    {
-      "file": "Условия_06.11.2026_ПРЕМИУМ.xlsx",
-      "as_of": "2026-11-06",
-      "status": "устарело",
-      "sheets": [
-        {
-          "sheet": "РАССРОЧКА",
-          "section": "installment",
-          "rows_taken": 10
-        },
-        {
-          "sheet": "АКЦИИ",
-          "section": "promotions",
-          "rows_taken": 12
-        },
-        {
-          "sheet": "ИПОТЕКА АКВАТОРИЯ",
-          "section": "mortgage",
-          "rows_taken": 16
-        },
-        {
-          "sheet": "Коммерция",
-          "section": "commercial",
-          "rows_taken": 6
-        }
-      ]
-    },
     {
       "file": "Обновление условий продаж с 09.12.2026",
       "as_of": "2026-12-09",
@@ -88,7 +19,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-09T18:37:39+00:00",
+  "generated_at": "2026-12-10T18:50:39+00:00",
   "count": 13,
   "projects": [
     {
