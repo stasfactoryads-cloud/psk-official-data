@@ -103,7 +103,8 @@
     }
   },
   "landing_urls": [
-    "https://ladoczsky.avenirspb.ru/"
+    "https://ladoczsky.avenirspb.ru/",
+    "https://ladoczsky.avenirspb.ru/live"
   ],
   "conditions_status": "актуально",
   "conditions_as_of": "2026-12-09",

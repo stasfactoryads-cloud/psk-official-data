@@ -321,7 +321,8 @@
         "https://aqua.psk-info.ru",
         "https://aqua.psk-info.ru/",
         "https://akvatoria-dom.mrqz.me/",
-        "https://mrqz.me/6a548fb949901400194729fd"
+        "https://mrqz.me/6a548fb949901400194729fd",
+        "https://promo.psk-info.ru/"
       ]
     },
     "assambleya-klubnyj-kvartal": {
@@ -1473,7 +1474,8 @@
       "tags": [],
       "landing_urls": [
         "https://sezony.psk-info.ru/",
-        "https://psk-info.ru/projects/sezony-vidovoj-kompleks"
+        "https://psk-info.ru/projects/sezony-vidovoj-kompleks",
+        "https://sezony-psk.tilda.ws/"
       ]
     },
     "plus-pulkovskij": {
@@ -2323,7 +2325,10 @@
         "Рассрочка"
       ],
       "landing_urls": [
-        "https://industrialavenir.ru/"
+        "https://industrialavenir.ru/",
+        "https://mrqz.me/invest-industrial",
+        "https://mrqz.me/Industrial-live",
+        "https://industrialavenir.mrqz.me/"
       ]
     },
     "bakunina33": {
@@ -3126,7 +3131,8 @@
         "Выгодная рассрочка"
       ],
       "landing_urls": [
-        "https://ladoczsky.avenirspb.ru/"
+        "https://ladoczsky.avenirspb.ru/",
+        "https://ladoczsky.avenirspb.ru/live"
       ]
     }
   }

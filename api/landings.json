@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T18:37:39+00:00",
+  "generated_at": "2026-12-10T18:42:49+00:00",
   "description": "Посадочные страницы (лендинги) проектов ГК ПСК. Обновляется ежедневно вместе с API.",
   "summary": {
     "projects_total": 13,
     "projects_with_landings": 11,
-    "links_total": 35,
-    "links_ok": 35,
+    "links_total": 41,
+    "links_ok": 41,
     "links_error": 0,
     "projects_without_landings": [
       "friends",
@@ -81,6 +81,12 @@
         },
         {
           "url": "https://mrqz.me/6a548fb949901400194729fd",
+          "type": "лендинг",
+          "status": "ok",
+          "http_code": 200
+        },
+        {
+          "url": "https://promo.psk-info.ru/",
           "type": "лендинг",
           "status": "ok",
           "http_code": 200
@@ -217,6 +223,24 @@
           "type": "лендинг",
           "status": "ok",
           "http_code": 200
+        },
+        {
+          "url": "https://mrqz.me/invest-industrial",
+          "type": "лендинг",
+          "status": "ok",
+          "http_code": 200
+        },
+        {
+          "url": "https://mrqz.me/Industrial-live",
+          "type": "лендинг",
+          "status": "ok",
+          "http_code": 200
+        },
+        {
+          "url": "https://industrialavenir.mrqz.me/",
+          "type": "лендинг",
+          "status": "ok",
+          "http_code": 200
         }
       ],
       "manual_check_date": null,
@@ -261,6 +285,12 @@
       "links": [
         {
           "url": "https://ladoczsky.avenirspb.ru/",
+          "type": "лендинг",
+          "status": "ok",
+          "http_code": 200
+        },
+        {
+          "url": "https://ladoczsky.avenirspb.ru/live",
           "type": "лендинг",
           "status": "ok",
           "http_code": 200
@@ -322,6 +352,12 @@
         {
           "url": "https://psk-info.ru/projects/sezony-vidovoj-kompleks",
           "type": "карточка проекта на сайте ПСК",
+          "status": "ok",
+          "http_code": 200
+        },
+        {
+          "url": "https://sezony-psk.tilda.ws/",
+          "type": "лендинг",
           "status": "ok",
           "http_code": 200
         }
