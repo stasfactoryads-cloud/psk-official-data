@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:28:31+00:00",
+  "generated_at": "2026-12-11T21:37:37+00:00",
   "source": "https://psk-info.ru/api/projects/<slug>/",
   "count": 12,
   "projects": {
@@ -23,7 +23,7 @@
         "released": false,
         "sellable": true,
         "is_coming": false,
-        "completion_percent": 5
+        "completion_percent": 6
       },
       "min_price": "22869552.00",
       "landing_url": "https://akvatoriya.psk-info.ru/",
@@ -307,7 +307,7 @@
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/54a51f6db7d42c9d0d1dcb517d4d26a3b1074eea.jpg",
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/be1e3ff02942dd118058e02dcae9a9a8b9c68a0b.jpg"
         ],
-        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/2d9f9baddb32d4a53203160a0bd8c79cb2e1fd49.jpg",
+        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/00e2482904babc20a2f50fb61184f4af88259172.jpg",
         "logo": "https://storage.yandexcloud.net/psk-media/media/p/p/g/36109191360938551e3f790857303d8b996202e6.png",
         "facade_or_plan_images": [
           "https://storage.yandexcloud.net/psk-media/media/p/p/g/2e94fd2d7f5d86341ec1cff8a74db208176be809.jpg",
@@ -643,9 +643,9 @@
         "released": false,
         "sellable": true,
         "is_coming": false,
-        "completion_percent": 50
+        "completion_percent": 55
       },
-      "min_price": "14445317.03",
+      "min_price": "14445313.35",
       "landing_url": "https://gavan.psk-info.ru/",
       "virtual_tour_url": "https://gavan.psk-info.ru/vtour",
       "genplan_url": null,
@@ -924,7 +924,7 @@
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/5b519fdac4e2ea71317e0738be0d09cba655141c.jpg",
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/03fa65627375e0c88826f298516fea299d8b70d5.jpg"
         ],
-        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/4d5c786ad778e8f10263dc0a497070d0ae23ce63.jpg",
+        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/660e2ee972d15e9fbcd31671541de963b431b0c8.jpg",
         "logo": "https://storage.yandexcloud.net/psk-media/media/p/p/g/38a0f647319ead154d4b8642c2325d74d9d75188.svg",
         "facade_or_plan_images": [
           "https://storage.yandexcloud.net/psk-media/media/p/p/g/884e45d5851d4f5a4271ef99f85ae1419053d951.jpg",
@@ -1233,7 +1233,7 @@
         "released": false,
         "sellable": true,
         "is_coming": false,
-        "completion_percent": 30
+        "completion_percent": 40
       },
       "min_price": "6938883.00",
       "landing_url": "https://sezony.psk-info.ru/",
@@ -1464,7 +1464,7 @@
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/0d04f5ac0864bab8a8f673a5265cc4bc66334c02.jpg",
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/1c5917fab2a6da80073d95ba284491a06c3ea535.jpg"
         ],
-        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/dd70b581dbf315d27a0757a4e9c8afe550dc4065.jpg",
+        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/ccaea5bd79d8bf892cfbfb5973439e1122a4a64d.jpg",
         "logo": "https://storage.yandexcloud.net/psk-media/media/p/p/g/f2c5a7d5dcbce2c67d2e1c394b1fafe8462d0627.png",
         "facade_or_plan_images": [
           "https://storage.yandexcloud.net/psk-media/media/p/p/g/5a5ab77cf12d20fc67f3bf546b343b2104779df1.jpg",
@@ -1498,7 +1498,7 @@
         "released": false,
         "sellable": true,
         "is_coming": false,
-        "completion_percent": 70
+        "completion_percent": 80
       },
       "min_price": "5641600.00",
       "landing_url": null,
@@ -1765,7 +1765,7 @@
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/29139a5e4f0c00eac536a03bdb5d745d23b50967.jpg",
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/a8dfec2b5e6fbd8194b665e9d6741f5e4e68ced4.jpg"
         ],
-        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/78cae45d1d27cb79a1773a4143fb1e0aa3e97b29.jpg",
+        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/6ce19f92841d21365e3195a70390ef14ca4f55e7.jpg",
         "logo": "https://storage.yandexcloud.net/psk-media/media/p/p/g/168beda3f68745a1ac49827fdc7efc031f095f74.png",
         "facade_or_plan_images": [
           "https://storage.yandexcloud.net/psk-media/media/p/p/g/2fb9ae67b2ddedf4d0d2eec2e01f35155429b024.jpg",
@@ -1799,7 +1799,7 @@
         "released": false,
         "sellable": true,
         "is_coming": false,
-        "completion_percent": 47
+        "completion_percent": 50
       },
       "min_price": "11635252.20",
       "landing_url": null,
@@ -2074,7 +2074,7 @@
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/a0f06c04c5bda1759cec9c195a26b731b14ac988.jpg",
           "https://storage.yandexcloud.net/psk-media/media/p/gi/i/8caf3fe62aac56ad7645e5490b115203525e4f03.jpeg"
         ],
-        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/8de2d006fda0875cdd8168b4d6fb919e313e1e37.jpg",
+        "photo_report_preview": "https://storage.yandexcloud.net/psk-media/media/project/image/03c509c437c2a7cedfac9eae4cbec6ddf021a833.jpg",
         "logo": "https://storage.yandexcloud.net/psk-media/media/p/p/g/1987707702113edb3f6e1fc154a607899eb538a9.png",
         "facade_or_plan_images": [
           "https://storage.yandexcloud.net/psk-media/media/p/p/g/bdc1ef71821ed3edb5bcfef7431cb5df82018e1e.jpg",
