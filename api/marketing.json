@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:22:37+00:00",
+  "generated_at": "2026-12-18T10:54:08+00:00",
   "source": "https://psk-info.ru/api/projects/<slug>/",
   "count": 12,
   "projects": {
@@ -2111,7 +2111,7 @@
         "is_coming": false,
         "completion_percent": 100
       },
-      "min_price": "5656819.35",
+      "min_price": "5300000.00",
       "landing_url": null,
       "virtual_tour_url": "https://file.motionpix.ru/3dd/industrial/",
       "genplan_url": null,
