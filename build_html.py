@@ -192,6 +192,16 @@ function renderMarketing() {
       p.utp && p.utp.length ? el("div", {}, el("b", {}, "УТП"), el("ul", {}, p.utp.map((u) => el("li", {}, el("b", {}, u.title + ": "), u.text)))) : null,
       p.advantages && p.advantages.length ? el("div", {}, el("b", {}, "Преимущества"), el("ul", {}, p.advantages.map((a) => el("li", {}, a.name ? a.name + (a.text ? " — " + a.text : "") : a.text)))) : null,
       el("div", {}, el("b", {}, "Видео: "), videos.length ? videos.map((v) => el("div", {}, el("a", { href: v, target: "_blank" }, v))) : el("span", { class: "small" }, "нет")),
+      p.streams && p.streams.cameras && p.streams.cameras.length ? el("div", { class: "streams" },
+        el("b", {}, "Видеотрансляции с объекта: "),
+        el("span", { class: "small" }, p.streams.online_camera_count + " из " + p.streams.camera_count + " онлайн"),
+        el("ul", {}, p.streams.cameras.map((c) => el("li", {},
+          el("span", { class: c.online ? "ok" : "warn" }, c.online ? "онлайн" : "оффлайн"), " ",
+          el("b", {}, c.name || "Камера"), " ",
+          c.player_url ? el("a", { href: c.player_url, target: "_blank" }, "Открыть трансляцию") : null,
+          c.snapshot_url ? el("a", { href: c.snapshot_url, target: "_blank", class: "small" }, "снимок") : null
+        )))
+      ) : null,
       el("div", {}, el("b", {}, "Фото: "), photos.length + " шт.", photos.length ? el("div", { class: "gallery" }, photos.slice(0, 12).map((u) => el("a", { href: u, target: "_blank" }, el("img", { src: u, loading: "lazy", alt: "" })))) : null),
       (p.landing_urls && p.landing_urls.length) ? el("div", {}, el("b", {}, "Лендинги: "), p.landing_urls.map((u) => el("div", {}, el("a", { href: u, target: "_blank" }, u)))) : el("p", { class: "small" }, "Лендингов нет"),
       p.virtual_tour_url ? el("p", {}, "Виртуальный тур: ", el("a", { href: p.virtual_tour_url, target: "_blank" }, p.virtual_tour_url)) : null

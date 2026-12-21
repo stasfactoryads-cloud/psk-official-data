@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-21T12:30:47+00:00",
+  "generated_at": "2026-12-21T14:26:20+00:00",
   "source": "https://psk-info.ru/api/projects/<slug>/",
+  "streams_source": "https://marketing.psk-info.ru/restream/streams.json",
+  "streams_generated_at": "2026-12-21T14:14:21.441626Z",
+  "streams_totals": {
+    "object_count": 12,
+    "camera_count": 29,
+    "online_camera_count": 29
+  },
   "count": 12,
   "projects": {
     "akvatoriya-premialnyj-dom": {
@@ -323,7 +330,50 @@
         "https://akvatoria-dom.mrqz.me/",
         "https://mrqz.me/6a548fb949901400194729fd",
         "https://promo.psk-info.ru/"
-      ]
+      ],
+      "streams": {
+        "object_name": "ЖК Акватория",
+        "camera_count": 3,
+        "online_camera_count": 3,
+        "cameras": [
+          {
+            "id": "5161ddfa-893d-4024-8ec0-14ee1072275a",
+            "name": "Aquatoria 1",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/5161ddfa-893d-4024-8ec0-14ee1072275a.html",
+            "hls_url": "https://video.psk-info.ru/memfs/5161ddfa-893d-4024-8ec0-14ee1072275a.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/5161ddfa-893d-4024-8ec0-14ee1072275a.jpg",
+            "width": 3840,
+            "height": 2160
+          },
+          {
+            "id": "9ee081b7-6f0f-4b75-b46a-1a641cbe23ac",
+            "name": "Акватория",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/9ee081b7-6f0f-4b75-b46a-1a641cbe23ac.html",
+            "hls_url": "https://video.psk-info.ru/memfs/9ee081b7-6f0f-4b75-b46a-1a641cbe23ac.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/9ee081b7-6f0f-4b75-b46a-1a641cbe23ac.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "b74ad294-6503-4185-923a-32f1a2a258ce",
+            "name": "Акватория центр",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/b74ad294-6503-4185-923a-32f1a2a258ce.html",
+            "hls_url": "https://video.psk-info.ru/memfs/b74ad294-6503-4185-923a-32f1a2a258ce.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/b74ad294-6503-4185-923a-32f1a2a258ce.jpg",
+            "width": 4096,
+            "height": 1860
+          }
+        ]
+      }
     },
     "assambleya-klubnyj-kvartal": {
       "id": 41,
@@ -621,7 +671,50 @@
         "https://psk-info.ru/projects/assambleya-klubnyj-kvartal",
         "https://assambleya-promo.psk-info.ru/",
         "https://mrqz.me/assambleya-psk"
-      ]
+      ],
+      "streams": {
+        "object_name": "ЖК Ассамблея",
+        "camera_count": 3,
+        "online_camera_count": 3,
+        "cameras": [
+          {
+            "id": "21220eb8-91d1-44cb-a08a-01927061e648",
+            "name": "Ассамблея 1",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/21220eb8-91d1-44cb-a08a-01927061e648.html",
+            "hls_url": "https://video.psk-info.ru/memfs/21220eb8-91d1-44cb-a08a-01927061e648.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/21220eb8-91d1-44cb-a08a-01927061e648.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "9b386238-1bb2-4bd1-a8a1-c6afed62cf75",
+            "name": "Ассамблея 2",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/9b386238-1bb2-4bd1-a8a1-c6afed62cf75.html",
+            "hls_url": "https://video.psk-info.ru/memfs/9b386238-1bb2-4bd1-a8a1-c6afed62cf75.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/9b386238-1bb2-4bd1-a8a1-c6afed62cf75.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "1ff84893-1f56-4952-b0b0-8d59f9f43f81",
+            "name": "Ассамблея 3",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/1ff84893-1f56-4952-b0b0-8d59f9f43f81.html",
+            "hls_url": "https://video.psk-info.ru/memfs/1ff84893-1f56-4952-b0b0-8d59f9f43f81.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/1ff84893-1f56-4952-b0b0-8d59f9f43f81.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      }
     },
     "galernaya-gavan": {
       "id": 42,
@@ -941,7 +1034,74 @@
         "https://dom.gavan.psk-info.ru",
         "https://mrqz.me/gavan_psk",
         "https://mrqz.me/gavan_psk_kr"
-      ]
+      ],
+      "streams": {
+        "object_name": "ЖК Галерная гавань",
+        "camera_count": 5,
+        "online_camera_count": 5,
+        "cameras": [
+          {
+            "id": "7b378d54-206f-42b2-9383-96dfc45eeab1",
+            "name": "Gavan Theater",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/7b378d54-206f-42b2-9383-96dfc45eeab1.html",
+            "hls_url": "https://video.psk-info.ru/memfs/7b378d54-206f-42b2-9383-96dfc45eeab1.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/7b378d54-206f-42b2-9383-96dfc45eeab1.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "a77d0212-7c51-4017-b536-9f6a8a0f7d7b",
+            "name": "Галерная гавань",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/a77d0212-7c51-4017-b536-9f6a8a0f7d7b.html",
+            "hls_url": "https://video.psk-info.ru/memfs/a77d0212-7c51-4017-b536-9f6a8a0f7d7b.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/a77d0212-7c51-4017-b536-9f6a8a0f7d7b.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "3adf379a-e7a0-468d-bdff-09ae732cabe2",
+            "name": "Галерная гавань 2",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/3adf379a-e7a0-468d-bdff-09ae732cabe2.html",
+            "hls_url": "https://video.psk-info.ru/memfs/3adf379a-e7a0-468d-bdff-09ae732cabe2.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/3adf379a-e7a0-468d-bdff-09ae732cabe2.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "3a38b523-4bdf-4a16-819f-9a58c24305dc",
+            "name": "Галерная гавань. Садик",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/3a38b523-4bdf-4a16-819f-9a58c24305dc.html",
+            "hls_url": "https://video.psk-info.ru/memfs/3a38b523-4bdf-4a16-819f-9a58c24305dc.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/3a38b523-4bdf-4a16-819f-9a58c24305dc.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "8f91a804-3a7d-45ee-aaf8-e3d2dfff0ab1",
+            "name": "Галерная гавань. Школа",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/8f91a804-3a7d-45ee-aaf8-e3d2dfff0ab1.html",
+            "hls_url": "https://video.psk-info.ru/memfs/8f91a804-3a7d-45ee-aaf8-e3d2dfff0ab1.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/8f91a804-3a7d-45ee-aaf8-e3d2dfff0ab1.jpg",
+            "width": 2304,
+            "height": 1296
+          }
+        ]
+      }
     },
     "optimist-zhiloj-kompleks": {
       "id": 45,
@@ -1211,7 +1371,26 @@
       "landing_urls": [
         "https://optimist.psk-info.ru/",
         "https://psk-info.ru/projects/optimist-zhiloj-kompleks"
-      ]
+      ],
+      "streams": {
+        "object_name": "ЖК Оптимист",
+        "camera_count": 1,
+        "online_camera_count": 1,
+        "cameras": [
+          {
+            "id": "1832aa4a-694b-4f3c-995d-a436c2ed07e2",
+            "name": "Оптимист",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/1832aa4a-694b-4f3c-995d-a436c2ed07e2.html",
+            "hls_url": "https://video.psk-info.ru/memfs/1832aa4a-694b-4f3c-995d-a436c2ed07e2.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/1832aa4a-694b-4f3c-995d-a436c2ed07e2.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      }
     },
     "sezony-vidovoj-kompleks": {
       "id": 43,
@@ -1476,7 +1655,26 @@
         "https://sezony.psk-info.ru/",
         "https://psk-info.ru/projects/sezony-vidovoj-kompleks",
         "https://sezony-psk.tilda.ws/"
-      ]
+      ],
+      "streams": {
+        "object_name": "ЖК Сезоны",
+        "camera_count": 1,
+        "online_camera_count": 1,
+        "cameras": [
+          {
+            "id": "f901b074-6532-433d-8cc9-5ac0a63d0ce5",
+            "name": "Сезоны",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/f901b074-6532-433d-8cc9-5ac0a63d0ce5.html",
+            "hls_url": "https://video.psk-info.ru/memfs/f901b074-6532-433d-8cc9-5ac0a63d0ce5.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/f901b074-6532-433d-8cc9-5ac0a63d0ce5.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      }
     },
     "plus-pulkovskij": {
       "id": 32,
@@ -1777,7 +1975,86 @@
       ],
       "landing_urls": [
         "https://pulkovsky.plus/dom/"
-      ]
+      ],
+      "streams": {
+        "object_name": "ЖК ПЛЮС Пулковский",
+        "camera_count": 6,
+        "online_camera_count": 6,
+        "cameras": [
+          {
+            "id": "caf2d281-5f64-49f3-8a5d-bacbc2bab208",
+            "name": "PLUS Pulkovsky 1 Vydacha kluchey",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/caf2d281-5f64-49f3-8a5d-bacbc2bab208.html",
+            "hls_url": "https://video.psk-info.ru/memfs/caf2d281-5f64-49f3-8a5d-bacbc2bab208.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/caf2d281-5f64-49f3-8a5d-bacbc2bab208.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "23451b51-b785-4830-8a1f-7b02ce1284fd",
+            "name": "PLUS Pulkovsky 2 Left",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/23451b51-b785-4830-8a1f-7b02ce1284fd.html",
+            "hls_url": "https://video.psk-info.ru/memfs/23451b51-b785-4830-8a1f-7b02ce1284fd.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/23451b51-b785-4830-8a1f-7b02ce1284fd.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "69a87eed-24da-42ff-828b-cc0e2f2bcd8f",
+            "name": "PLUS Pulkovsky 3 Right",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/69a87eed-24da-42ff-828b-cc0e2f2bcd8f.html",
+            "hls_url": "https://video.psk-info.ru/memfs/69a87eed-24da-42ff-828b-cc0e2f2bcd8f.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/69a87eed-24da-42ff-828b-cc0e2f2bcd8f.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "99f1304c-5f2d-4de3-95d1-88037a74a6fe",
+            "name": "PLUS Pulkovsky 5 Shkola",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/99f1304c-5f2d-4de3-95d1-88037a74a6fe.html",
+            "hls_url": "https://video.psk-info.ru/memfs/99f1304c-5f2d-4de3-95d1-88037a74a6fe.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/99f1304c-5f2d-4de3-95d1-88037a74a6fe.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "32c4a2a1-22ac-40ec-a19d-5a18bb75361a",
+            "name": "PLUS Pulkovsky 6 Third",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/32c4a2a1-22ac-40ec-a19d-5a18bb75361a.html",
+            "hls_url": "https://video.psk-info.ru/memfs/32c4a2a1-22ac-40ec-a19d-5a18bb75361a.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/32c4a2a1-22ac-40ec-a19d-5a18bb75361a.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "387a41b9-6d97-4225-9e6b-e2456e455914",
+            "name": "PLUS Pulkovsky 7 Dom-2",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/387a41b9-6d97-4225-9e6b-e2456e455914.html",
+            "hls_url": "https://video.psk-info.ru/memfs/387a41b9-6d97-4225-9e6b-e2456e455914.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/387a41b9-6d97-4225-9e6b-e2456e455914.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      }
     },
     "zhk-respect": {
       "id": 39,
@@ -2087,7 +2364,62 @@
         "https://respect-dom.ru",
         "https://psk-info.ru/projects/zhk-respect",
         "https://domrespect.ru/"
-      ]
+      ],
+      "streams": {
+        "object_name": "ЖК РЕСПЕКТ",
+        "camera_count": 4,
+        "online_camera_count": 4,
+        "cameras": [
+          {
+            "id": "20070d35-1740-4477-8bea-dcd8572ef0a5",
+            "name": "Respect 1",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/20070d35-1740-4477-8bea-dcd8572ef0a5.html",
+            "hls_url": "https://video.psk-info.ru/memfs/20070d35-1740-4477-8bea-dcd8572ef0a5.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/20070d35-1740-4477-8bea-dcd8572ef0a5.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "9cfb7c0a-384c-477f-b725-ba9e09d3974a",
+            "name": "Respect 2",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/9cfb7c0a-384c-477f-b725-ba9e09d3974a.html",
+            "hls_url": "https://video.psk-info.ru/memfs/9cfb7c0a-384c-477f-b725-ba9e09d3974a.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/9cfb7c0a-384c-477f-b725-ba9e09d3974a.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "59814cc4-055f-4ddf-baf5-8bc62f4efe71",
+            "name": "Respect 3",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/59814cc4-055f-4ddf-baf5-8bc62f4efe71.html",
+            "hls_url": "https://video.psk-info.ru/memfs/59814cc4-055f-4ddf-baf5-8bc62f4efe71.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/59814cc4-055f-4ddf-baf5-8bc62f4efe71.jpg",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "id": "fdf8b7cd-52b3-492b-b5da-28674b18e81a",
+            "name": "Respect 4",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/fdf8b7cd-52b3-492b-b5da-28674b18e81a.html",
+            "hls_url": "https://video.psk-info.ru/memfs/fdf8b7cd-52b3-492b-b5da-28674b18e81a.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/fdf8b7cd-52b3-492b-b5da-28674b18e81a.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      }
     },
     "industrial-avenir": {
       "id": 40,
@@ -2329,7 +2661,26 @@
         "https://mrqz.me/invest-industrial",
         "https://mrqz.me/Industrial-live",
         "https://industrialavenir.mrqz.me/"
-      ]
+      ],
+      "streams": {
+        "object_name": "Апарт-отель Industrial AVENIR",
+        "camera_count": 1,
+        "online_camera_count": 1,
+        "cameras": [
+          {
+            "id": "2b2ca786-fa28-4fda-89a6-46c811172f84",
+            "name": "Industrial",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/2b2ca786-fa28-4fda-89a6-46c811172f84.html",
+            "hls_url": "https://video.psk-info.ru/memfs/2b2ca786-fa28-4fda-89a6-46c811172f84.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/2b2ca786-fa28-4fda-89a6-46c811172f84.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      }
     },
     "bakunina33": {
       "id": 30,
@@ -2577,7 +2928,26 @@
       "tags": [],
       "landing_urls": [
         "https://lp.bakunina33.house/"
-      ]
+      ],
+      "streams": {
+        "object_name": "ЖК BAKUNINA 33",
+        "camera_count": 1,
+        "online_camera_count": 1,
+        "cameras": [
+          {
+            "id": "94811d88-f028-4e18-8697-604c07ed4b40",
+            "name": "Bakunina",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/94811d88-f028-4e18-8697-604c07ed4b40.html",
+            "hls_url": "https://video.psk-info.ru/memfs/94811d88-f028-4e18-8697-604c07ed4b40.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/94811d88-f028-4e18-8697-604c07ed4b40.jpg",
+            "width": 2304,
+            "height": 1296
+          }
+        ]
+      }
     },
     "korona": {
       "id": 22,
@@ -2792,7 +3162,26 @@
       "landing_urls": [
         "https://nord-corona.ru/",
         "https://mrqz.me/nord-corona"
-      ]
+      ],
+      "streams": {
+        "object_name": "ЖК Северная корона",
+        "camera_count": 1,
+        "online_camera_count": 1,
+        "cameras": [
+          {
+            "id": "30a6e186-723d-481d-a1a0-15722120283c",
+            "name": "Северная корона",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/30a6e186-723d-481d-a1a0-15722120283c.html",
+            "hls_url": "https://video.psk-info.ru/memfs/30a6e186-723d-481d-a1a0-15722120283c.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/30a6e186-723d-481d-a1a0-15722120283c.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      }
     },
     "korona_apart": {
       "id": 23,
@@ -3133,7 +3522,26 @@
       "landing_urls": [
         "https://ladoczsky.avenirspb.ru/",
         "https://ladoczsky.avenirspb.ru/live"
-      ]
+      ],
+      "streams": {
+        "object_name": "Апарт-отель Ladozhsky AVENIR",
+        "camera_count": 1,
+        "online_camera_count": 1,
+        "cameras": [
+          {
+            "id": "36fcc090-a6d7-4eea-85e3-418905b426ec",
+            "name": "Ladozhsky",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/36fcc090-a6d7-4eea-85e3-418905b426ec.html",
+            "hls_url": "https://video.psk-info.ru/memfs/36fcc090-a6d7-4eea-85e3-418905b426ec.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/36fcc090-a6d7-4eea-85e3-418905b426ec.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      }
     }
   }
 }
