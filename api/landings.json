@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T12:31:28+00:00",
+  "generated_at": "2026-12-21T14:32:49+00:00",
   "description": "Посадочные страницы (лендинги) проектов ГК ПСК. Обновляется ежедневно вместе с API.",
   "summary": {
     "projects_total": 13,
     "projects_with_landings": 11,
-    "links_total": 41,
-    "links_ok": 41,
+    "links_total": 42,
+    "links_ok": 42,
     "links_error": 0,
     "projects_without_landings": [
       "friends",
@@ -87,6 +87,12 @@
         },
         {
           "url": "https://promo.psk-info.ru/",
+          "type": "лендинг",
+          "status": "ok",
+          "http_code": 200
+        },
+        {
+          "url": "http://promoaqua.psk-info.ru/",
           "type": "лендинг",
           "status": "ok",
           "http_code": 200
