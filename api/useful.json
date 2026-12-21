@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-11-05T09:30:00+00:00",
   "section": "Полезный материал",
-  "count": 3,
+  "count": 4,
   "items": [
     {
       "title": "Генератор планировок",
@@ -17,6 +17,11 @@
       "title": "Просмотрщик фидов",
       "description": "Просмотр и проверка фидов ГК ПСК.",
       "url": "https://stasfactoryads-cloud.github.io/psk-feeds/"
+    },
+    {
+      "title": "Видеотрансляции с объектов",
+      "description": "Прямые трансляции веб-камер с объектов ГК ПСК.",
+      "url": "https://marketing.psk-info.ru/restream/"
     }
   ]
 }

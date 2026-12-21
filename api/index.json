@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:31:28+00:00",
+  "generated_at": "2026-12-21T14:53:07+00:00",
   "repository": "https://github.com/stasfactoryads-cloud/psk-official-data",
   "base_url": "https://raw.githubusercontent.com/stasfactoryads-cloud/psk-official-data/main/api/",
   "alerts": [],
@@ -17,7 +17,7 @@
       "title": "Маркетинг: описания, УТП, фото и видео",
       "description": "Текст о проекте, преимущества, инфраструктура, прямые ссылки на фото (media.photos) и видео (media.videos).",
       "url": "https://raw.githubusercontent.com/stasfactoryads-cloud/psk-official-data/main/api/marketing.json",
-      "generated_at": "2026-12-21T12:30:47+00:00",
+      "generated_at": "2026-12-21T14:32:34+00:00",
       "count": 12
     },
     {
@@ -53,7 +53,7 @@
       "title": "Лендинги: посадочные страницы проектов",
       "description": "Все посадочные страницы по проектам, ссылки проверены запросом (HTTP-статус). Обновляется ежедневно.",
       "url": "https://raw.githubusercontent.com/stasfactoryads-cloud/psk-official-data/main/api/landings.json",
-      "generated_at": "2026-12-21T12:31:28+00:00"
+      "generated_at": "2026-12-21T14:32:49+00:00"
     },
     {
       "file": "useful.json",
@@ -61,7 +61,7 @@
       "description": "Полезные ссылки для работы: генератор карточек с планировками, фиды для агентств недвижимости, просмотрщик фидов.",
       "url": "https://raw.githubusercontent.com/stasfactoryads-cloud/psk-official-data/main/api/useful.json",
       "generated_at": "2026-11-05T09:30:00+00:00",
-      "count": 3
+      "count": 4
     },
     {
       "file": "utp.json",
