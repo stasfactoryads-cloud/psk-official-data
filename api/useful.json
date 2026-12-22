@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-11-05T09:30:00+00:00",
   "section": "Полезный материал",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "title": "Генератор планировок",
@@ -22,6 +22,11 @@
       "title": "Видеотрансляции с объектов",
       "description": "Прямые трансляции веб-камер с объектов ГК ПСК.",
       "url": "https://marketing.psk-info.ru/restream/"
+    },
+    {
+      "title": "Фиды проектов",
+      "description": "Фиды проектов ГК ПСК для рекламных и партнерских площадок.",
+      "url": "https://marketing.psk-info.ru/feeds/"
     }
   ]
 }
