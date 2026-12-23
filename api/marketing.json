@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T12:21:09+00:00",
+  "generated_at": "2026-12-23T11:56:51+00:00",
   "source": "https://psk-info.ru/api/projects/<slug>/",
   "streams_source": "https://marketing.psk-info.ru/restream/streams.json",
-  "streams_generated_at": "2026-12-22T12:14:21.825917Z",
+  "streams_generated_at": "2026-12-23T11:44:21.619065Z",
   "streams_totals": {
     "object_count": 12,
-    "camera_count": 29,
-    "online_camera_count": 29
+    "camera_count": 28,
+    "online_camera_count": 28
   },
   "count": 12,
   "projects": {
@@ -1038,8 +1038,8 @@
       ],
       "streams": {
         "object_name": "ЖК Галерная гавань",
-        "camera_count": 5,
-        "online_camera_count": 5,
+        "camera_count": 4,
+        "online_camera_count": 4,
         "cameras": [
           {
             "id": "7b378d54-206f-42b2-9383-96dfc45eeab1",
@@ -1062,18 +1062,6 @@
             "player_url": "https://video.psk-info.ru/a77d0212-7c51-4017-b536-9f6a8a0f7d7b.html",
             "hls_url": "https://video.psk-info.ru/memfs/a77d0212-7c51-4017-b536-9f6a8a0f7d7b.m3u8",
             "snapshot_url": "https://video.psk-info.ru/memfs/a77d0212-7c51-4017-b536-9f6a8a0f7d7b.jpg",
-            "width": 1920,
-            "height": 1080
-          },
-          {
-            "id": "3adf379a-e7a0-468d-bdff-09ae732cabe2",
-            "name": "Галерная гавань 2",
-            "online": true,
-            "process_state": "running",
-            "hls_accessible": true,
-            "player_url": "https://video.psk-info.ru/3adf379a-e7a0-468d-bdff-09ae732cabe2.html",
-            "hls_url": "https://video.psk-info.ru/memfs/3adf379a-e7a0-468d-bdff-09ae732cabe2.m3u8",
-            "snapshot_url": "https://video.psk-info.ru/memfs/3adf379a-e7a0-468d-bdff-09ae732cabe2.jpg",
             "width": 1920,
             "height": 1080
           },

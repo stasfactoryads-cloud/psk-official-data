@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T12:21:58+00:00",
+  "generated_at": "2026-12-23T11:57:36+00:00",
   "description": "Посадочные страницы (лендинги) проектов ГК ПСК. Обновляется ежедневно вместе с API.",
   "summary": {
     "projects_total": 13,
     "projects_with_landings": 11,
     "links_total": 42,
-    "links_ok": 42,
-    "links_error": 0,
+    "links_ok": 39,
+    "links_error": 3,
     "projects_without_landings": [
       "friends",
       "korona_apart"
@@ -94,8 +94,8 @@
         {
           "url": "http://promoaqua.psk-info.ru/",
           "type": "лендинг",
-          "status": "ok",
-          "http_code": 200
+          "status": "ошибка",
+          "http_code": 403
         }
       ],
       "manual_check_date": "2026-10-21",
@@ -298,8 +298,8 @@
         {
           "url": "https://ladoczsky.avenirspb.ru/live",
           "type": "лендинг",
-          "status": "ok",
-          "http_code": 200
+          "status": "ошибка",
+          "http_code": 456
         }
       ],
       "manual_check_date": null,
@@ -364,8 +364,8 @@
         {
           "url": "https://sezony-psk.tilda.ws/",
           "type": "лендинг",
-          "status": "ok",
-          "http_code": 200
+          "status": "ошибка",
+          "http_code": 456
         }
       ],
       "manual_check_date": "2026-10-21",
