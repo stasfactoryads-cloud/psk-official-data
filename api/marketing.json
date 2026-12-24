@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T11:56:51+00:00",
+  "generated_at": "2026-12-24T12:02:14+00:00",
   "source": "https://psk-info.ru/api/projects/<slug>/",
   "streams_source": "https://marketing.psk-info.ru/restream/streams.json",
-  "streams_generated_at": "2026-12-23T11:44:21.619065Z",
+  "streams_generated_at": "2026-12-24T11:44:21.789772Z",
   "streams_totals": {
     "object_count": 12,
-    "camera_count": 28,
-    "online_camera_count": 28
+    "camera_count": 27,
+    "online_camera_count": 27
   },
   "count": 12,
   "projects": {
@@ -675,8 +675,8 @@
       ],
       "streams": {
         "object_name": "ЖК Ассамблея",
-        "camera_count": 3,
-        "online_camera_count": 3,
+        "camera_count": 2,
+        "online_camera_count": 2,
         "cameras": [
           {
             "id": "21220eb8-91d1-44cb-a08a-01927061e648",
@@ -687,18 +687,6 @@
             "player_url": "https://video.psk-info.ru/21220eb8-91d1-44cb-a08a-01927061e648.html",
             "hls_url": "https://video.psk-info.ru/memfs/21220eb8-91d1-44cb-a08a-01927061e648.m3u8",
             "snapshot_url": "https://video.psk-info.ru/memfs/21220eb8-91d1-44cb-a08a-01927061e648.jpg",
-            "width": 1920,
-            "height": 1080
-          },
-          {
-            "id": "9b386238-1bb2-4bd1-a8a1-c6afed62cf75",
-            "name": "Ассамблея 2",
-            "online": true,
-            "process_state": "running",
-            "hls_accessible": true,
-            "player_url": "https://video.psk-info.ru/9b386238-1bb2-4bd1-a8a1-c6afed62cf75.html",
-            "hls_url": "https://video.psk-info.ru/memfs/9b386238-1bb2-4bd1-a8a1-c6afed62cf75.m3u8",
-            "snapshot_url": "https://video.psk-info.ru/memfs/9b386238-1bb2-4bd1-a8a1-c6afed62cf75.jpg",
             "width": 1920,
             "height": 1080
           },
