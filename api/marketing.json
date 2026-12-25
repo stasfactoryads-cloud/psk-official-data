@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T12:02:14+00:00",
+  "generated_at": "2026-12-25T11:53:51+00:00",
   "source": "https://psk-info.ru/api/projects/<slug>/",
   "streams_source": "https://marketing.psk-info.ru/restream/streams.json",
-  "streams_generated_at": "2026-12-24T11:44:21.789772Z",
+  "streams_generated_at": "2026-12-25T11:44:21.793858Z",
   "streams_totals": {
     "object_count": 12,
     "camera_count": 27,
