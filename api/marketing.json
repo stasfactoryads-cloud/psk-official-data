@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T11:31:43+00:00",
+  "generated_at": "2026-12-28T13:49:52+00:00",
   "source": "https://psk-info.ru/api/projects/<slug>/",
   "streams_source": "https://marketing.psk-info.ru/restream/streams.json",
-  "streams_generated_at": "2026-12-27T11:14:21.944183Z",
+  "streams_generated_at": "2026-12-28T13:44:21.789866Z",
   "streams_totals": {
     "object_count": 12,
     "camera_count": 28,
@@ -679,14 +679,14 @@
         "online_camera_count": 2,
         "cameras": [
           {
-            "id": "9b386238-1bb2-4bd1-a8a1-c6afed62cf75",
-            "name": "Ассамблея 2",
+            "id": "21220eb8-91d1-44cb-a08a-01927061e648",
+            "name": "Ассамблея 1",
             "online": true,
             "process_state": "running",
             "hls_accessible": true,
-            "player_url": "https://video.psk-info.ru/9b386238-1bb2-4bd1-a8a1-c6afed62cf75.html",
-            "hls_url": "https://video.psk-info.ru/memfs/9b386238-1bb2-4bd1-a8a1-c6afed62cf75.m3u8",
-            "snapshot_url": "https://video.psk-info.ru/memfs/9b386238-1bb2-4bd1-a8a1-c6afed62cf75.jpg",
+            "player_url": "https://video.psk-info.ru/21220eb8-91d1-44cb-a08a-01927061e648.html",
+            "hls_url": "https://video.psk-info.ru/memfs/21220eb8-91d1-44cb-a08a-01927061e648.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/21220eb8-91d1-44cb-a08a-01927061e648.jpg",
             "width": 1920,
             "height": 1080
           },
@@ -2061,8 +2061,8 @@
         "quarter_max": 4
       },
       "status": {
-        "label": "Первая очередь сдана",
-        "released": false,
+        "label": "Вторая очередь сдана",
+        "released": true,
         "sellable": true,
         "is_coming": false,
         "completion_percent": 50
