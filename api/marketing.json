@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T12:28:20+00:00",
+  "generated_at": "2026-12-31T12:49:25+00:00",
   "source": "https://psk-info.ru/api/projects/<slug>/",
   "streams_source": "https://marketing.psk-info.ru/restream/streams.json",
-  "streams_generated_at": "2026-12-30T12:14:21.791831Z",
+  "streams_generated_at": "2026-12-31T12:44:22.067963Z",
   "streams_totals": {
     "object_count": 12,
-    "camera_count": 26,
-    "online_camera_count": 26
+    "camera_count": 25,
+    "online_camera_count": 25
   },
   "count": 12,
   "projects": {
@@ -675,9 +675,21 @@
       ],
       "streams": {
         "object_name": "ЖК Ассамблея",
-        "camera_count": 1,
-        "online_camera_count": 1,
+        "camera_count": 2,
+        "online_camera_count": 2,
         "cameras": [
+          {
+            "id": "9b386238-1bb2-4bd1-a8a1-c6afed62cf75",
+            "name": "Ассамблея 2",
+            "online": true,
+            "process_state": "running",
+            "hls_accessible": true,
+            "player_url": "https://video.psk-info.ru/9b386238-1bb2-4bd1-a8a1-c6afed62cf75.html",
+            "hls_url": "https://video.psk-info.ru/memfs/9b386238-1bb2-4bd1-a8a1-c6afed62cf75.m3u8",
+            "snapshot_url": "https://video.psk-info.ru/memfs/9b386238-1bb2-4bd1-a8a1-c6afed62cf75.jpg",
+            "width": 1920,
+            "height": 1080
+          },
           {
             "id": "1ff84893-1f56-4952-b0b0-8d59f9f43f81",
             "name": "Ассамблея 3",
@@ -1014,8 +1026,8 @@
       ],
       "streams": {
         "object_name": "ЖК Галерная гавань",
-        "camera_count": 4,
-        "online_camera_count": 4,
+        "camera_count": 3,
+        "online_camera_count": 3,
         "cameras": [
           {
             "id": "a77d0212-7c51-4017-b536-9f6a8a0f7d7b",
@@ -1026,18 +1038,6 @@
             "player_url": "https://video.psk-info.ru/a77d0212-7c51-4017-b536-9f6a8a0f7d7b.html",
             "hls_url": "https://video.psk-info.ru/memfs/a77d0212-7c51-4017-b536-9f6a8a0f7d7b.m3u8",
             "snapshot_url": "https://video.psk-info.ru/memfs/a77d0212-7c51-4017-b536-9f6a8a0f7d7b.jpg",
-            "width": 1920,
-            "height": 1080
-          },
-          {
-            "id": "3adf379a-e7a0-468d-bdff-09ae732cabe2",
-            "name": "Галерная гавань 2",
-            "online": true,
-            "process_state": "running",
-            "hls_accessible": true,
-            "player_url": "https://video.psk-info.ru/3adf379a-e7a0-468d-bdff-09ae732cabe2.html",
-            "hls_url": "https://video.psk-info.ru/memfs/3adf379a-e7a0-468d-bdff-09ae732cabe2.m3u8",
-            "snapshot_url": "https://video.psk-info.ru/memfs/3adf379a-e7a0-468d-bdff-09ae732cabe2.jpg",
             "width": 1920,
             "height": 1080
           },
@@ -1943,8 +1943,8 @@
       ],
       "streams": {
         "object_name": "ЖК ПЛЮС Пулковский",
-        "camera_count": 6,
-        "online_camera_count": 6,
+        "camera_count": 5,
+        "online_camera_count": 5,
         "cameras": [
           {
             "id": "caf2d281-5f64-49f3-8a5d-bacbc2bab208",
@@ -1979,18 +1979,6 @@
             "player_url": "https://video.psk-info.ru/69a87eed-24da-42ff-828b-cc0e2f2bcd8f.html",
             "hls_url": "https://video.psk-info.ru/memfs/69a87eed-24da-42ff-828b-cc0e2f2bcd8f.m3u8",
             "snapshot_url": "https://video.psk-info.ru/memfs/69a87eed-24da-42ff-828b-cc0e2f2bcd8f.jpg",
-            "width": 1920,
-            "height": 1080
-          },
-          {
-            "id": "99f1304c-5f2d-4de3-95d1-88037a74a6fe",
-            "name": "PLUS Pulkovsky 5 Shkola",
-            "online": true,
-            "process_state": "running",
-            "hls_accessible": true,
-            "player_url": "https://video.psk-info.ru/99f1304c-5f2d-4de3-95d1-88037a74a6fe.html",
-            "hls_url": "https://video.psk-info.ru/memfs/99f1304c-5f2d-4de3-95d1-88037a74a6fe.m3u8",
-            "snapshot_url": "https://video.psk-info.ru/memfs/99f1304c-5f2d-4de3-95d1-88037a74a6fe.jpg",
             "width": 1920,
             "height": 1080
           },
@@ -2641,8 +2629,8 @@
             "player_url": "https://video.psk-info.ru/2b2ca786-fa28-4fda-89a6-46c811172f84.html",
             "hls_url": "https://video.psk-info.ru/memfs/2b2ca786-fa28-4fda-89a6-46c811172f84.m3u8",
             "snapshot_url": "https://video.psk-info.ru/memfs/2b2ca786-fa28-4fda-89a6-46c811172f84.jpg",
-            "width": null,
-            "height": null
+            "width": 1920,
+            "height": 1080
           }
         ]
       }
